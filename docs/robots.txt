@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://msukpirom.github.io/TaxMate/sitemap.xml
